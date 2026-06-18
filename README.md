@@ -1,0 +1,1 @@
+# HCL-Cron-Manager\n\n## Overview\nEnterprise-grade cron manager implementation in HCL.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/HCL-Cron-Manager.git\ncd HCL-Cron-Manager\n# Build instructions depend on the language\n```\n
